@@ -1,0 +1,1 @@
+Using version 1.8.1 of Nightmare Redux located here: http://www.mudinfo.net/viewtopic.php?f=52&t=1710
