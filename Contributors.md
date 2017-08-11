@@ -1,1 +1,2 @@
-Using version 1.8.1 of Nightmare Redux located here: http://www.mudinfo.net/viewtopic.php?f=52&t=1710
+* Use version 1.8.1 of Nightmare Redux located here: http://www.mudinfo.net/viewtopic.php?f=52&t=1710
+* Ensure that adequate notes are created when committing an update to the repository on what was fixed or updated.
