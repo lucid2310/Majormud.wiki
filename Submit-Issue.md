@@ -1,1 +1,1 @@
-If an issue is found with the current version, navigate the the Issues tab and "Create Issue"
+If an issue is found with the current version, navigate the "Issues" tab and click the button "New Issue"
